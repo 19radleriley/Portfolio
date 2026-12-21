@@ -95,6 +95,12 @@ const work = [
                          .setAltText("This is a screenshot of a simple web app I created when I was getting started in web development. The thumnail depicts the home page of a hypothetical site where I can sell my art with several item categories (ex. 'portraits' 'shirts' etc)."),
 
     // ==================== Personal ====================
+    new MasonryGridItem().setImage("https://img.vsco.co/375c41/273964258/6b2971ae16442a5a9651c656/vsco_122126.jpg")
+                         .addTag(workTypes.personal.tag)
+                         .setAltText("A watercolor painting of an agate sitting in a pool of water."), 
+    new MasonryGridItem().setImage("https://img.vsco.co/375c41/273964258/6b269935944eef17539c9465/vsco_121926.jpg")
+                         .addTag(workTypes.personal.tag)
+                         .setAltText("A watercolor painting of a loon."), 
     new MasonryGridItem().setImage("https://img.vsco.co/cdn-cgi/image/width=960,height=1280/375c41/273964258/6b254dce7d3c3ea8fb50d66e/vsco_121826.jpg")
                          .addTag(workTypes.personal.tag)
                          .setAltText("A watercolor painting of a street in Cusco, Peru."), 
